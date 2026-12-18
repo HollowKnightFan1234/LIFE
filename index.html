@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIFE | Life Simulation</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <header class="topbar">
+            <div class="brand">
+                <span class="brand-icon">L</span>
+                <div>
+                    <h1>LIFE</h1>
+                    <p>LIFE SIMULATION ENGINE</p>
+                </div>
+            </div>
+
+            <div class="header-status">
+                <span class="status-dot"></span>
+                SYSTEM INITIALISED
+            </div>
+
+            <button class="mode-button">STANDARD MODE</button>
+        </header>
+
+        <nav class="navigation">
+            <button class="active">Simulation</button>
+            <button>Character</button>
+            <button>Relationships</button>
+            <button>Timeline</button>
+            <button>Console</button>
+            <button>Settings</button>
+        </nav>
+
+        <main class="dashboard">
+
+            <section class="story-panel">
+                <div class="panel-heading">
+                    <span>SIMULATION / STORY</span>
+                    <span class="muted">NO ACTIVE CHARACTER</span>
+                </div>
+
+                <div class="welcome">
+                    <div class="welcome-label">WELCOME TO LIFE</div>
+                    <h2>A life is waiting<br>to be generated.</h2>
+                    <p>
+                        Create a character, generate their family
+                        history and begin a simulation spanning
+                        an entire human lifetime.
+                    </p>
+                    <button id="create-button" class="primary-button">
+                        CREATE NEW LIFE →
+                    </button>
+                </div>
+
+                <div class="event-area">
+                    <h3>EVENT STREAM</h3>
+                    <p>Simulation events will appear here.</p>
+                </div>
+            </section>
+
+            <aside class="character-panel">
+                <div class="panel-heading">CHARACTER PROFILE</div>
+
+                <div class="empty-character">
+                    <div class="avatar">?</div>
+                    <h3>No character generated</h3>
+                    <p>Your character information will appear here.</p>
+                </div>
+
+                <div class="statistics">
+                    <div><span>Age</span><strong>—</strong></div>
+                    <div><span>Location</span><strong>—</strong></div>
+                    <div><span>Education</span><strong>—</strong></div>
+                    <div><span>Health</span><strong>—</strong></div>
+                    <div><span>Relationships</span><strong>—</strong></div>
+                    <div><span>Life records</span><strong>0</strong></div>
+                </div>
+            </aside>
+
+        </main>
+
+        <footer>
+            LIFE SIMULATION ENGINE
+            <span>VERSION 0.1.0</span>
+        </footer>
+
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
